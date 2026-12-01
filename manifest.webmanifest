@@ -1,0 +1,17 @@
+{
+  "name": "절주 기록",
+  "short_name": "절주 기록",
+  "description": "음주 기록, 회복 체크, 음주 패턴 분석",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E1412",
+  "theme_color": "#0E1412",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
