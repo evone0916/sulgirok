@@ -7,7 +7,7 @@
 - `index.html` — 앱 본체
 - `manifest.webmanifest` — 앱 이름·아이콘·색 (설치에 필요)
 - `sw.js` — 오프라인 실행용 서비스 워커
-- `icons/` — 앱 아이콘
+- `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png` — 앱 아이콘 (폴더 없이 모두 같은 위치)
 
 ## 올리는 방법 (택 1, 모두 무료)
 반드시 **https 주소**여야 설치와 오프라인 기능이 동작합니다. 아래 서비스는 모두 https를 기본 제공합니다.

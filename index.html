@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="절주 기록"><meta name="theme-color" content="#0E1412" id="tc"><script>try{var t=localStorage.getItem("sulgirok.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-app-theme",t)}catch(e){}</script>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="절주 기록"><meta name="theme-color" content="#0E1412" id="tc"><script>try{var t=localStorage.getItem("sulgirok.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-app-theme",t)}catch(e){}</script>
 <title>절주 기록</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -25,6 +25,15 @@ h1{font:800 26px/1.15 "Inter","Noto Sans KR",sans-serif;margin:2px 0 0;letter-sp
 .filebtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--card2);color:var(--ink);font-size:16px;font-weight:600;cursor:pointer;flex:1 1 auto}.filebtn input{position:absolute;width:1px;height:1px;opacity:0}.filebtn:focus-within{outline:2px solid var(--em);outline-offset:2px}.row>button{flex:1 1 auto}
 .fblink{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;background:var(--card2);color:var(--ink);text-decoration:none;font-weight:600}
 .intro{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center;padding:16px}.intro>div{background:var(--card);color:var(--ink);border-radius:24px;max-width:520px;width:100%;padding:22px 20px calc(18px + env(safe-area-inset-bottom))}.intro h3{margin:0 0 10px;font-size:20px}.intro ul{margin:0 0 16px;padding-left:20px}.intro li{margin:8px 0;font-size:15px;color:var(--soft)}
+.okc{color:var(--em)}.chip.ng{background:var(--g1b);color:var(--g1f)}
+.goalhero .gh-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.goalhero .gh-main{margin:8px 0 4px}.goalhero .big{color:var(--em)}
+.rew>div b{font-size:22px}
+.bars .b.bb{background:var(--mut);opacity:.45}.bars .b.cw{opacity:.7}.ma.tgt{border-top-color:var(--ink)}.goal.basel{border-top-color:var(--amb)}
+.pricegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr));gap:8px}
+.tbl.plan td:first-child{white-space:normal}
+@media(max-width:600px){.tbl.plan tr{grid-template-columns:repeat(3,minmax(0,1fr))}.tbl.plan td.num{white-space:normal;overflow-wrap:anywhere}}
+.ma.tgt{box-shadow:0 0 0 1px var(--bg)}
+.dstat{font-size:13px;color:var(--mut);background:var(--card);border-radius:14px;padding:10px 14px;margin-bottom:12px}.dstat.live{background:var(--emd);color:var(--ink)}.dstat.live b{color:var(--em)}.dstat.edit{background:var(--card2);color:var(--ink)}.chip.livec{margin-top:4px;background:var(--em);color:var(--on)}
 .goalf{margin-top:12px}.conv{margin:4px 0 0;font-size:13px;color:var(--em);font-weight:600}.clsug{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--card2);border-radius:12px;padding:8px 8px 8px 12px;margin-top:8px;font-size:13px}
 #unitseg button{font-size:14px;padding:0 4px;white-space:nowrap}.clsug button{background:var(--em);color:var(--on);font-weight:700;min-height:38px;border-radius:10px}
 .theme-seg button{display:flex;align-items:center;justify-content:center;gap:6px}
@@ -35,7 +44,7 @@ h1{font:800 26px/1.15 "Inter","Noto Sans KR",sans-serif;margin:2px 0 0;letter-sp
 .bacline{background:var(--card);border-radius:22px;padding:16px 18px;margin-top:12px;display:flex;flex-direction:column;gap:2px}.bacline b{font-size:30px;font-weight:800;color:var(--em);letter-spacing:-.02em;line-height:1.2}
 .k{font-size:12px;color:var(--mut)}.big{font:800 clamp(28px,7vw,44px)/1 "Inter",sans-serif;white-space:nowrap;letter-spacing:-.02em}.big small{font-size:15px;font-weight:600;color:var(--mut)}
 .meter{height:8px;background:var(--card2);border-radius:999px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--em);border-radius:999px}.meter i.over{background:var(--warn)}
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--tab);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:6px max(8px,calc((100vw - 760px)/2)) calc(10px + env(safe-area-inset-bottom))}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--tab);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px max(8px,calc((100vw - 760px)/2)) calc(10px + env(safe-area-inset-bottom))}
 .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;color:var(--mut);text-decoration:none;font-size:11px;font-weight:600}.tabbar a svg{width:22px;height:22px}.tabbar a.on{color:var(--em)}
 h2{font:800 20px/1.25 "Inter","Noto Sans KR",sans-serif;margin:28px 0 10px;letter-spacing:-.01em}
 section{padding-top:16px}
@@ -113,6 +122,7 @@ a{color:var(--em)}
 <div id="demobar" class="demo" hidden><span>예시 데이터를 보고 있습니다. 저장되지 않습니다.</span><button data-act="demo-off">예시 끄기</button></div>
 
 <section id="v-log">
+<div class="dstat" id="draftstat"></div>
 <div class="box">
 <div class="row"><label>날짜<input type="date" id="f-date"></label><label>시작<input type="time" id="f-start"></label><label>끝<input type="time" id="f-end"></label></div>
 </div>
@@ -123,14 +133,16 @@ a{color:var(--em)}
 <div class="box" style="margin-top:8px"><div class="q">자리 <span class="note">필수</span></div><div class="seg" id="pg" role="group" aria-label="자리 대분류"></div><div class="chips" id="pdx" role="group" aria-label="세부 자리"></div>
 <div class="q" style="margin-top:12px">마신 이유 <span class="note">선택 · 여러 개 가능</span></div><div class="chips" id="why" role="group" aria-label="마신 이유"></div>
 <div class="q" style="margin-top:12px">스스로 원했나요 <span class="note">선택</span></div><div class="seg" id="will" role="group" aria-label="자발성"></div></div>
-<label>메모 <span class="note">선택</span><input id="f-note" placeholder="자유 메모"></label>
+<div class="row"><label>쓴 돈 (원) <span class="note">선택</span><input type="number" inputmode="numeric" id="f-cost" placeholder="비우면 술값 설정으로 추정"></label><label>메모 <span class="note">선택</span><input id="f-note" placeholder="자유 메모"></label></div>
 <div class="sum" id="dsum"></div>
 <p class="note" id="bacnote"></p>
-<div class="row"><button class="pri" data-act="save" style="flex:2">기록 저장</button><button data-act="reset" style="flex:1">새로 쓰기</button></div>
+<div class="row"><button class="pri" data-act="finish" id="finishbtn" style="flex:2">완료</button><button data-act="reset" style="flex:1">새 기록</button></div>
 <p class="note" id="savemsg" role="status"></p>
 <h2>최근 기록</h2>
 <div class="list" id="list"></div>
 </section>
+
+<section id="v-goal" hidden><div id="goalv"></div></section>
 
 <section id="v-recover" hidden>
 <div class="box"><label>어떤 음주에 대한 회복인가요<select id="r-sess"></select></label><p class="note" id="r-ctx"></p></div>
@@ -153,13 +165,14 @@ a{color:var(--em)}
 <div class="row"><label>성별<select id="s-sex"><option value="m">남</option><option value="f">여</option></select></label><label>나이<input type="number" inputmode="numeric" id="s-age"></label><label>키 cm<input type="number" inputmode="decimal" id="s-ht"></label><label>체중 kg<input type="number" inputmode="decimal" id="s-w"></label></div>
 <p class="note" id="s-tbw"></p>
 <div class="row"><label>평소 수면시간 (시간)<input type="number" inputmode="decimal" step="0.5" id="s-sl"></label><label>평소 안정시 심박 (선택)<input type="number" inputmode="numeric" id="s-hr"></label><label>마시면 얼굴이 빨개지나요<select id="s-fl"><option value="">아니오·모름</option><option value="1">예</option></select></label></div></div>
-<div class="box"><div class="q">나의 절주 목표</div>
+<div class="box"><div class="q">나의 절주 목표</div><p class="note" id="plannote" hidden style="margin:4px 0 0;color:var(--em)">감량 플랜이 진행 중이라, 지금은 목표 탭의 단계 목표가 적용됩니다. 아래 값은 플랜을 끝내면 다시 쓰입니다.</p>
 <p class="note" style="margin:2px 0 8px">평소 마시는 술 기준으로 입력하세요. 앱이 표준잔으로 바꿔서 계산합니다.</p>
 <div class="q" style="font-size:13px;font-weight:600;color:var(--mut)">입력 단위</div><div class="seg" id="unitseg" role="group" aria-label="입력 단위"></div>
 <div class="goalf"><label>한 번에 최대 (<span class="ul"></span>)<input type="number" inputmode="decimal" step="0.5" id="s-gx"></label><p class="conv" id="cv-gx"></p><div id="clsug"></div></div>
 <div class="goalf"><label>일주일에 최대 (<span class="ul"></span>)<input type="number" inputmode="decimal" step="0.5" id="s-gs"></label><p class="conv" id="cv-gs"></p></div>
 <div class="goalf"><label>일주일에 마시는 날 최대 (일)<input type="number" inputmode="numeric" id="s-gd"></label></div>
 <details class="guide"><summary>표준잔이 뭔가요?</summary><p class="note" style="margin:6px 0 0">술 종류가 달라도 비교할 수 있게, 들어 있는 순수 알코올 10g을 1잔으로 센 단위입니다(WHO 기준). 소주 1병 ≈ 4.5잔, 소주 1잔(50ml) ≈ 0.6잔, 생맥주 500cc ≈ 1.8잔, 와인 1잔 ≈ 1.5잔입니다. 앱의 모든 계산과 그래프는 표준잔으로 합니다.</p></details></div>
+<div class="box"><div class="q">술값 <span class="note">아낀 돈 계산용</span></div><p class="note" style="margin:4px 0 8px">식당 가격 기준 예시값입니다. 자주 가는 곳 가격으로 바꾸세요. 기록할 때 쓴 돈을 넣으면 그 금액이 우선합니다.</p><div class="pricegrid" id="pricegrid"></div></div>
 <button class="pri" data-act="ssave" style="width:100%">설정 저장</button><p class="note" id="smsg" role="status"></p>
 <h2>데이터</h2>
 <div class="box sa-only" hidden><div class="q">백업</div><p class="note" style="margin:4px 0 10px">기록은 이 휴대폰에만 저장됩니다. 휴대폰을 바꾸거나 앱을 지우기 전에 백업 파일을 저장해 두세요.</p><div class="row"><button data-act="backup">백업 파일 저장</button><label class="filebtn">백업 파일 불러오기<input type="file" id="impfile" accept=".json,application/json"></label></div></div>
@@ -174,7 +187,7 @@ a{color:var(--em)}
 </div>
 
 <div class="intro" id="intro" hidden role="dialog" aria-modal="true" aria-labelledby="introh"><div><h3 id="introh">시작하기 전에</h3><ul><li><b>기록은 이 기기에만 저장됩니다.</b> 서버로 보내지 않으며, 휴대폰을 바꿀 땐 설정 탭에서 백업 파일을 저장하세요.</li><li><b>혈중알코올은 공식으로 계산한 추정치</b>라 실제와 다를 수 있습니다. 운전 가능 여부 판단에 절대 쓰지 마세요.</li><li>회복 점수와 신체변화 정보는 참고용이며 의학적 진단이 아닙니다.</li></ul><button class="pri" data-act="introok" style="width:100%">확인했습니다</button></div></div>
-<nav id="nav" class="tabbar" aria-label="화면"><a href="#log" data-v="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8 21h8"/></svg>기록</a><a href="#recover" data-v="recover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>회복</a><a href="#pattern" data-v="pattern"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>패턴</a><a href="#settings" data-v="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>설정</a></nav>
+<nav id="nav" class="tabbar" aria-label="화면"><a href="#log" data-v="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8 21h8"/></svg>기록</a><a href="#goal" data-v="goal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>목표</a><a href="#recover" data-v="recover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>회복</a><a href="#pattern" data-v="pattern"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>패턴</a><a href="#settings" data-v="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>설정</a></nav>
 <script>
 {
 const P=[
@@ -218,7 +231,7 @@ const simC=new Map();
 function sim(s,beta){const st=S.settings;const key=JSON.stringify([s.date,s.start,s.end,s.drinks,s.food,beta,st.w,st.ht,st.age,st.sex]);if(simC.has(key))return simC.get(key);
  const [a,b]=times(s);const A=grams(s);const dur=Math.max(1,(b-a)/6e4);const ka=Math.LN2/(s.food===false?10:30);const k=.08/TBW();const dt=5;
  let gut=0,bac=0,pk=0,pkT=0,t=0;const pts=[];
- for(;t<=4320;t+=dt){if(t<dur)gut+=A/dur*Math.min(dt,dur-t);const ab=gut*(1-Math.exp(-ka*dt));gut-=ab;bac=Math.max(0,bac+ab*k-beta/60*dt);pts.push(bac);if(bac>pk){pk=bac;pkT=t}if(t>=dur&&bac<=0&&gut<.01)break}
+ for(;t<=4320;t+=dt){if(t<dur)gut+=A/dur*Math.min(dt,dur-t);const ab=gut*(1-Math.exp(-ka*dt));gut-=ab;bac=Math.max(0,bac+ab*k-beta/60*dt);pts.push(bac);if(bac>pk){pk=bac;pkT=t}if(t>=dur&&bac<=0&&gut*k<beta/60*dt)break}
  const r={a,pk,pkAt:new Date(a.getTime()+pkT*6e4),zero:new Date(a.getTime()+t*6e4),pts};if(simC.size>500)simC.clear();simC.set(key,r);return r}
 const bacAt=(s,t,beta=BETA.avg)=>{const r=sim(s,beta);const i=Math.floor((t-r.a)/3e5);return i<0||i>=r.pts.length?0:r.pts[i]};
 const zeroAt=(s,beta=BETA.slow)=>sim(s,beta).zero;
@@ -258,29 +271,46 @@ async function initDb(){
 }
 
 /* draft */
-let D;
-function newDraft(){D={id:null,date:today(),start:'19:00',end:'22:00',c:{},cml:'',cabv:'',cn:'',note:'',food:'1',pg:'',pd:'',why:[],will:''};fillDraft()}
-function fillDraft(){$('f-date').value=D.date;$('f-start').value=D.start;$('f-end').value=D.end;$('c-ml').value=D.cml;$('c-abv').value=D.cabv;$('c-n').value=D.cn;$('f-note').value=D.note;$('f-food').value=D.food||'1';renderCtx();$('savemsg').textContent=D.id?'기존 기록을 수정 중입니다.':''}
-function draftSession(){const drinks=Object.entries(D.c).filter(([,n])=>n>0).map(([k,n])=>({k,n}));if(+D.cn>0&&+D.cml>0&&+D.cabv>0)drinks.push({k:'custom',ml:+D.cml,abv:+D.cabv,n:+D.cn});return {id:D.id,date:D.date,start:D.start,end:D.end,drinks,note:D.note,food:D.food!=='0',place:D.pg?{g:D.pg,d:D.pd}:null,why:[...D.why],will:D.will}}
+let D;const DK='sulgirok.draft';
+const newId=()=>'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const rnd5=(d,up)=>{const x=new Date(d);const m=x.getMinutes();x.setMinutes(up?Math.ceil(m/5)*5:Math.floor(m/5)*5,0,0);return x};
+function saveDK(){try{D&&D.id?localStorage.setItem(DK,JSON.stringify({id:D.id,live:D.live,tt:D.tt,lt:D.lt||0,t:Date.now()})):localStorage.removeItem(DK)}catch(e){}}
+function newDraft(keep){D={id:null,date:today(),start:'19:00',end:'22:00',c:{},cml:'',cabv:'',cn:'',note:'',food:'1',pg:'',pd:'',why:[],will:'',cost:'',live:false,tt:false,lt:0};if(!keep)saveDK();fillDraft()}
+function loadSessionToDraft(s,extra){const c={};let cu=null;(s.drinks||[]).forEach(d=>{if(d.k==='custom')cu=d;else c[d.k]=d.n});D={id:s.id,date:s.date,start:s.start,end:s.end,c,cml:cu?cu.ml:'',cabv:cu?cu.abv:'',cn:cu?cu.n:'',note:s.note||'',food:s.food===false?'0':'1',pg:s.place?s.place.g:'',pd:s.place?s.place.d:'',why:[...(s.why||[])],will:s.will||'',cost:s.cost||'',live:false,tt:true,lt:0,...(extra||{})};saveDK();fillDraft()}
+function restoreDraft(){try{const j=JSON.parse(localStorage.getItem(DK)||'null');if(!j)return false;const s=S.sessions.find(x=>x.id===j.id);if(!s){localStorage.removeItem(DK);return false}
+ const idle=(Date.now()-(j.lt||s.u||j.t))/36e5;if(idle>6){if(s.live){s.live=false;s.u=Date.now();persistSoon(s)}localStorage.removeItem(DK);return false}
+ loadSessionToDraft(s,{live:!!j.live,tt:!!j.tt,lt:j.lt||0});return true}catch(e){return false}}
+function drawStat(){const el=$('draftstat');if(!el)return;el.className='dstat'+(D.live?' live':D.id?' edit':'');el.innerHTML=D.live?`<b>진행 중인 술자리</b> · ${esc(D.start)} 시작 · 술을 담을 때마다 자동 저장`:D.id?`<b>${esc(dlabel(D.date))} 기록 수정 중</b> · 바뀐 내용은 자동 저장`:'술을 담으면 바로 자동 저장됩니다. 오늘 기록은 시작·끝 시각도 자동으로 채워집니다.';const fb=$('finishbtn');if(fb)fb.textContent=D.live?'술자리 끝내기':'완료'}
+function fillDraft(){$('f-date').value=D.date;$('f-start').value=D.start;$('f-end').value=D.end;$('c-ml').value=D.cml;$('c-abv').value=D.cabv;$('c-n').value=D.cn;$('f-note').value=D.note;$('f-cost').value=D.cost||'';$('f-food').value=D.food||'1';renderCtx();$('savemsg').textContent='';drawStat()}
+let pTimer=null,flushing=false;const pendingP=new Map();
+function persistSoon(s){saveLocal();if(S.demo||!col)return;pendingP.set(s.id,s);clearTimeout(pTimer);pTimer=setTimeout(flushP,800)}
+async function flushP(){if(flushing){clearTimeout(pTimer);pTimer=setTimeout(flushP,500);return}flushing=true;const items=[...pendingP.values()];pendingP.clear();for(const x of items){try{if(x.__del)await col.doc(x.id).delete();else await col.doc(x.id).set(body(x));setSync('cloud')}catch(e){setSync('err')}}flushing=false}
+function autosave(){const s=draftSession();
+ if(!s.drinks.length){if(D.id){const id=D.id;S.sessions=S.sessions.filter(x=>x.id!==id);D.id=null;D.live=false;saveDK();saveLocal();if(!S.demo&&col){pendingP.set(id,{id,__del:true});clearTimeout(pTimer);pTimer=setTimeout(flushP,800)}$('savemsg').textContent='담긴 술이 없어 이 기록을 지웠습니다.';renderList();renderLabel();drawStat()}return}
+ if(!D.id)D.id=newId();const old=S.sessions.find(x=>x.id===D.id);s.id=D.id;s.rec=old?old.rec||null:null;s.live=!!D.live;s.u=Date.now();
+ S.sessions=S.sessions.filter(x=>x.id!==s.id).concat(s);saveDK();
+ $('savemsg').innerHTML=`자동 저장됨 ${hm(new Date())}`+(D.pg&&D.pd?'':' · <span class="warn">자리를 골라 주세요</span>');
+ renderList();renderLabel();drawStat();persistSoon(s)}
+function draftSession(){const drinks=Object.entries(D.c).filter(([,n])=>n>0).map(([k,n])=>({k,n}));if(+D.cn>0&&+D.cml>0&&+D.cabv>0)drinks.push({k:'custom',ml:+D.cml,abv:+D.cabv,n:+D.cn});return {id:D.id,date:D.date,start:D.start,end:D.end,drinks,note:D.note,food:D.food!=='0',place:D.pg?{g:D.pg,d:D.pd}:null,why:[...D.why],will:D.will,cost:+D.cost>0?+D.cost:0}}
 function renderCtx(){const on=(c)=>c?'on':'';$('pg').innerHTML=PLACE.map(p=>`<button data-act="pg" data-v="${p.k}" class="${on(D.pg===p.k)}" aria-pressed="${D.pg===p.k}">${p.n}</button>`).join('');
  const p=PLACE.find(x=>x.k===D.pg);$('pdx').hidden=!p||p.d.length<2;$('pdx').innerHTML=p&&p.d.length>1?p.d.map(([k,n])=>`<button data-act="pd" data-v="${k}" class="${on(D.pd===k)}" aria-pressed="${D.pd===k}">${n}</button>`).join(''):'';
  $('why').innerHTML=WHY.map(([k,n])=>`<button data-act="why" data-v="${k}" class="${on(D.why.includes(k))}" aria-pressed="${D.why.includes(k)}">${n}</button>`).join('');
  $('will').innerHTML=WILL.map(([k,n])=>`<button data-act="will" data-v="${k}" class="${on(D.will===k)}" aria-pressed="${D.will===k}">${n}</button>`).join('')}
 function renderDrinks(){const LIST=[...P,...OLD.filter(o=>D.c[o.k]>0)];$('drinks').innerHTML=LIST.map(p=>{const n=D.c[p.k]||0;return `<div class="dr${n?' has':''}"><div><b>${p.n}</b><span>${p.u} · ${p.abv}%</span></div><div class="ctr"><button data-act="dec" data-k="${p.k}" aria-label="${p.n} ${p.u} 빼기">−</button><output>${f1(n)}</output><button data-act="inc" data-k="${p.k}" aria-label="${p.n} ${p.u} 더하기">+</button></div></div>`}).join('')}
-function renderDsum(){const s=draftSession();const g=grams(s),sd=g/10;const over=sd>(+S.settings.gx||99);
+function renderDsum(){const s=draftSession();const g=grams(s),sd=g/10;const over=sd>G().gx;
  const av=sim(s,BETA.avg),sl=sim(s,BETA.slow),fa=sim(s,BETA.fast);
  $('dsum').innerHTML=`<div><span class="k">순알코올</span><b>${f1(g)}g</b></div><div><span class="k">표준잔</span><b class="${over?'warn':''}">${f1(sd)}잔</b></div><div><span class="k">추정 최고치</span><b>${g?av.pk.toFixed(3)+'%':'–'}</b></div><div><span class="k">0% 시각(보수적)</span><b>${g?hm(sl.zero):'–'}</b></div>`;
  const CL=condLine();const overCL=CL.ok&&sd>CL.c;
- $('bacnote').innerHTML=g?(over?`<span class="warn">1회 상한 ${esc(S.settings.gx)}잔을 넘습니다.</span> `:'')+(overCL?`<span class="warn">컨디션 한계선(${f1(CL.c)}잔)을 넘습니다. 이 구간에서 다음 날 회복은 평균 ${CL.ha}점이었습니다.</span> `:'')+`0% 도달 추정: 분해가 빠르면 ${dt2(fa.zero)}, 평균 ${dt2(av.zero)}, 느리면 ${dt2(sl.zero)}. 추정치이며 운전 판단 기준이 아닙니다.`:'마신 술을 + 버튼으로 담으세요. 끝 시각을 모르면 대략 넣어도 됩니다.'}
+ $('bacnote').innerHTML=g?(over?`<span class="warn">${G().plan?'이번 단계 1회 최대 목표':'1회 상한'} ${f1(G().gx)}잔을 넘습니다.</span> `:'')+(overCL?`<span class="warn">컨디션 한계선(${f1(CL.c)}잔)을 넘습니다. 이 구간에서 다음 날 회복은 평균 ${CL.ha}점이었습니다.</span> `:'')+`0% 도달 추정: 분해가 빠르면 ${dt2(fa.zero)}, 평균 ${dt2(av.zero)}, 느리면 ${dt2(sl.zero)}. 추정치이며 운전 판단 기준이 아닙니다.`:'마신 술을 + 버튼으로 담으세요. 끝 시각을 모르면 대략 넣어도 됩니다.'}
 function renderList(){const L=sorted().slice(0,30);$('list').innerHTML=L.length?L.map(s=>{const sc=recScore(s.rec);const dr=(s.drinks||[]).map(d=>d.k==='custom'?`직접 ${f1(d.n)}`:`${PM[d.k]?.n||''} ${f1(d.n)}${(PM[d.k]?.u||'').split(' ')[0]}`).join(', ');
- return `<div class="it"><div class="d">${esc(dlabel(s.date))}</div><div><b>${f1(std(s))}잔</b> <span class="s">${esc(placeLabel(s))} · ${esc(dr)}${s.note?' · '+esc(s.note):''}</span><br>${sc==null?'<span class="chip no">회복 미기록</span>':`<span class="chip ${gcls(sc)}">회복 ${sc}점 · ${grade(sc)}</span>`}</div><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="ghost" data-act="edit" data-id="${esc(s.id)}">수정</button><button class="ghost" data-act="del" data-id="${esc(s.id)}">삭제</button></div></div>`}).join(''):'<div class="empty">아직 기록이 없습니다. 위에서 첫 기록을 남기거나, 설정 탭에서 예시 데이터로 둘러보세요.</div>'}
+ return `<div class="it"><div class="d">${esc(dlabel(s.date))}${s.live?'<br><span class="chip livec">진행 중</span>':''}</div><div><b>${f1(std(s))}잔</b> <span class="s">${esc(placeLabel(s))} · ${esc(dr)}${s.note?' · '+esc(s.note):''}</span><br>${sc==null?'<span class="chip no">회복 미기록</span>':`<span class="chip ${gcls(sc)}">회복 ${sc}점 · ${grade(sc)}</span>`}</div><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="ghost" data-act="edit" data-id="${esc(s.id)}">수정</button><button class="ghost" data-act="del" data-id="${esc(s.id)}">삭제</button></div></div>`}).join(''):'<div class="empty">아직 기록이 없습니다. 위에서 첫 기록을 남기거나, 설정 탭에서 예시 데이터로 둘러보세요.</div>'}
 
 /* header label */
-function renderLabel(){const now=new Date(),ws=wk(now);const wsS=ds(ws);const W=S.sessions.filter(s=>s.date>=wsS&&s.date<=today());const st=W.reduce((a,s)=>a+std(s),0);const days=new Set(W.filter(s=>std(s)>0).map(s=>s.date)).size;const gs=+S.settings.gs||10,gd=+S.settings.gd||2;
+function renderLabel(){const now=new Date(),ws=wk(now);const wsS=ds(ws);const W=S.sessions.filter(s=>s.date>=wsS&&s.date<=today());const st=W.reduce((a,s)=>a+std(s),0);const days=new Set(W.filter(s=>std(s)>0).map(s=>s.date)).size;const GG=G(),gs=GG.gs,gd=GG.gd;
  const last=sorted().find(s=>std(s)>0&&s.date<=today());const ago=last?Math.round((pd(today())-pd(last.date))/864e5):null;
  const act=S.sessions.map(s=>({s,b:bacAt(s,now)})).filter(x=>x.b>0).sort((a,b)=>b.b-a.b)[0];
  const C=2*Math.PI*52,pct=Math.min(1,st/gs);const dd=new Date();$('hdate').textContent=`${dd.getMonth()+1}월 ${dd.getDate()}일 ${DOW[(dd.getDay()+6)%7]}요일`;
- $('label').innerHTML=`<div class="hero"><div class="ring"><svg viewBox="0 0 124 124" aria-hidden="true"><circle cx="62" cy="62" r="52" class="rt"/>${pct>0?`<circle cx="62" cy="62" r="52" class="rv${st>gs?' over':''}" stroke-dasharray="${C*pct} ${C}" transform="rotate(-90 62 62)"/>`:''}</svg><div class="rc"><b>${f1(st)}</b><span>/ ${esc(gs)}잔</span></div></div><div class="hstat"><div><span class="k">이번 주 표준잔 (월~)</span><span class="hv${st>gs?' warn':''}">${st>gs?`목표보다 ${f1(st-gs)}잔 초과`:`목표까지 ${f1(gs-st)}잔`}</span></div><div><span class="k">음주일</span><span class="hv${days>gd?' warn':''}">${days} / ${esc(gd)}일</span></div><div><span class="k">마지막 음주</span><span class="hv">${ago==null?'기록 없음':ago===0?'오늘':ago===1?'어제':ago+'일 전'}${last&&last.place?' · '+esc(placeLabel(last).split(' · ').pop()):''}</span></div></div></div>`+(act?`<div class="bacline"><span class="k">지금 추정 혈중알코올</span><b>${act.b.toFixed(3)}%</b><span class="note">보수적으로 ${dt2(zeroAt(act.s))} 이후 0% · 추정치이며 운전 판단 기준이 아닙니다</span></div>`:'')}
+ $('label').innerHTML=`<div class="hero"><div class="ring"><svg viewBox="0 0 124 124" aria-hidden="true"><circle cx="62" cy="62" r="52" class="rt"/>${pct>0?`<circle cx="62" cy="62" r="52" class="rv${st>gs?' over':''}" stroke-dasharray="${C*pct} ${C}" transform="rotate(-90 62 62)"/>`:''}</svg><div class="rc"><b>${f1(st)}</b><span>/ ${esc(gs)}잔</span></div></div><div class="hstat"><div><span class="k">${GG.plan?`감량 ${GG.step}단계 · 이번 주`:"이번 주 표준잔 (월~)"}</span><span class="hv${st>gs?' warn':''}">${st>gs?`목표보다 ${f1(st-gs)}잔 초과`:`목표까지 ${f1(gs-st)}잔`}</span></div><div><span class="k">음주일</span><span class="hv${days>gd?' warn':''}">${days} / ${esc(gd)}일</span></div><div><span class="k">마지막 음주</span><span class="hv">${ago==null?'기록 없음':ago===0?'오늘':ago===1?'어제':ago+'일 전'}${last&&last.place?' · '+esc(placeLabel(last).split(' · ').pop()):''}</span></div></div></div>`+(act?`<div class="bacline"><span class="k">지금 추정 혈중알코올</span><b>${act.b.toFixed(3)}%</b><span class="note">보수적으로 ${dt2(zeroAt(act.s))} 이후 0% · 추정치이며 운전 판단 기준이 아닙니다</span></div>`:'')}
 
 /* recovery */
 let R=null;
@@ -412,7 +442,7 @@ function renderPattern(){const el=$('pat');const all=S.sessions.filter(s=>std(s)
  const t=today(),tw=wk(new Date());
  let sw;if(PER==='all'){sw=wk(pd(all.map(s=>s.date).sort()[0]));const lim=new Date(tw);lim.setDate(lim.getDate()-25*7);if(sw<lim)sw=lim}else{sw=new Date(tw);sw.setDate(sw.getDate()-(+PER-1)*7)}
  const ps=ds(sw);const L=all.filter(s=>s.date>=ps);const perL=PER==='all'?'전체 기간':`최근 ${PER}주`;
- const tot=L.reduce((a,s)=>a+std(s),0);const gx=+S.settings.gx||6,gs=+S.settings.gs||10;
+ const tot=L.reduce((a,s)=>a+std(s),0);const GG=G(),gx=GG.gx,gs=GG.gs;
  const stat=arr=>{const n=arr.length,v=arr.reduce((a,s)=>a+std(s),0);const r=arr.filter(s=>s.rec);return {n,v,avg:n?v/n:0,share:tot?v/tot*100:0,over:n?arr.filter(s=>std(s)>gx).length/n*100:0,rec:r.length?Math.round(r.reduce((a,s)=>a+recScore(s.rec),0)/r.length):null}};
  const groups=GORD.map(k=>({k,arr:L.filter(s=>gOf(s)===k)})).filter(x=>x.arr.length).map(x=>({...x,...stat(x.arr)})).sort((a,b)=>b.v-a.v);
  /* 요약 */
@@ -494,6 +524,77 @@ function applyTheme(t){const r=document.documentElement;if(t==='auto')r.removeAt
 function renderTheme(){const t=getTheme();$('themeseg').innerHTML=[['auto','자동'],['light','라이트'],['dark','다크']].map(([k,l])=>`<button data-act="theme" data-v="${k}" class="${t===k?'on':''}" aria-pressed="${t===k}">${l}</button>`).join('')}
 async function importText(txt){try{const j=JSON.parse(txt);const arr=(j.sessions||[]).filter(s=>s&&s.id&&/^\d{4}-\d{2}-\d{2}$/.test(s.date)&&Array.isArray(s.drinks));if(S.demo){S.demo=false;S.sessions=real||S.sessions;real=null}
   const m=new Map(S.sessions.map(s=>[s.id,s]));arr.forEach(s=>m.set(s.id,{...s,u:Date.now()}));S.sessions=[...m.values()];if(j.settings)Object.assign(S.settings,j.settings);render();$('dmsg').textContent=`${arr.length}건을 가져왔습니다.`;saveLocal();if(col){for(const s of arr)await persist(m.get(s.id));try{await col.doc('settings').set({...S.settings})}catch(e){}}}catch(err){$('dmsg').textContent='JSON 형식이 올바르지 않습니다.'}}
+/* plan: 기준점·단계 감량·보상 */
+const PRICE0={soju:6000,sojug:900,somaek:2000,beer:5000,can5:3000,wine:10000,makgeolli:5000,whisky:10000,highball:8000,can:2500};
+const price=k=>{const p=S.settings.price||{};const v=p[k];return +(v!=null&&v!==''?v:(PRICE0[k]||0))};
+const estCost=s=>(s.drinks||[]).reduce((a,d)=>a+(d.k==='custom'?((+d.ml||0)*(+d.abv||0)/100*.789/10)*(price('soju')/uf('soju'))*(+d.n||0):price(d.k)*(+d.n||0)),0);
+const costOf=s=>+s.cost>0?+s.cost:estCost(s);
+const wonF=x=>(x<0?'−':'')+(Math.round(Math.abs(x)/100)*100).toLocaleString('ko-KR')+'원';
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const wkStat=m=>{const a=ds(m),b=ds(addD(m,6));const ss=S.sessions.filter(s=>std(s)>0&&s.date>=a&&s.date<=b);return {wk:ss.reduce((x,s)=>x+std(s),0),days:new Set(ss.map(s=>s.date)).size,max:ss.length?Math.max(...ss.map(std)):0,cost:ss.reduce((x,s)=>x+costOf(s),0),ss}};
+const firstRecWk=()=>{const d=S.sessions.map(s=>s.date).sort()[0];return d?wk(pd(d)):null};
+function baseline(endMon){const f=firstRecWk();if(!f)return null;const W=[];for(let i=1;i<=4;i++){const m=addD(endMon,-7*i);if(m<f)break;W.push(m)}if(!W.length)return null;
+ const st=W.map(wkStat),all=st.flatMap(x=>x.ss),r=all.filter(s=>s.rec),n=W.length;
+ return {n,from:ds(W[n-1]),to:ds(addD(W[0],6)),wk:st.reduce((a,x)=>a+x.wk,0)/n,days:st.reduce((a,x)=>a+x.days,0)/n,max:Math.max(0,...st.map(x=>x.max)),per:all.length?all.reduce((a,s)=>a+std(s),0)/all.length:0,cost:st.reduce((a,x)=>a+x.cost,0)/n,rec:r.length?r.reduce((a,s)=>a+recScore(s.rec),0)/r.length:null,recN:r.length,weeks:W.map((m,i)=>({m,wk:st[i].wk})).reverse()}}
+const STEP=4;
+function planInfo(){const P=S.settings.plan;if(!P||!P.start||!P.base)return null;const st=pd(P.start),k=1-(+P.pct||10)/100,now=wk(new Date());const steps=[];let t={wk:P.base.wk*k,days:P.base.days*k,max:P.base.max*k};
+ for(let i=0;i<60;i++){const s0=addD(st,i*STEP*7);if(s0>now)break;const weeks=[];for(let j=0;j<STEP;j++){const m=addD(s0,j*7);if(m>now)break;weeks.push({m,cur:+m===+now,...wkStat(m)})}
+  const cw=weeks.filter(w=>!w.cur),n=cw.length,done=n===STEP;
+  const act=n?{wk:cw.reduce((a,w)=>a+w.wk,0)/n,days:cw.reduce((a,w)=>a+w.days,0)/n,max:Math.max(0,...cw.map(w=>w.max))}:null;
+  const ok=act?{wk:act.wk<=t.wk+1e-9,days:act.days<=t.days+1e-9,max:act.max<=t.max+1e-9}:null;
+  steps.push({i,s0,e0:addD(s0,STEP*7-1),weeks,t:{...t},act,done,ok});
+  if(done)t={wk:Math.min(act.wk*k,t.wk),days:Math.min(act.days*k,t.days),max:Math.min(act.max*k,t.max)}}
+ return {P,steps,cur:steps[steps.length-1],k,now}}
+function G(){const pi=planInfo();if(pi&&pi.cur){const t=pi.cur.t;return {gs:r1(t.wk),gd:r1(t.days),gx:r1(t.max),plan:true,step:pi.cur.i+1}}return {gs:+S.settings.gs||10,gd:+S.settings.gd||2,gx:+S.settings.gx||6,plan:false}}
+function rewards(pi){const b=pi.P.base,now=pi.now;const W=pi.steps.flatMap(s=>s.weeks);const comp=W.filter(w=>!w.cur),curW=W.find(w=>w.cur);
+ const recOf=ws=>{const r=ws.flatMap(w=>w.ss).filter(s=>s.rec);return r.length?{v:r.reduce((a,s)=>a+recScore(s.rec),0)/r.length,n:r.length}:null};
+ return {comp,curW,saved:comp.reduce((a,w)=>a+(b.wk-w.wk),0),money:comp.reduce((a,w)=>a+(b.cost-w.cost),0),recPlan:recOf(W),recBelow:recOf(comp.filter(w=>w.wk<b.wk)),recAbove:recOf(comp.filter(w=>w.wk>=b.wk))}}
+let PCT=10;
+const sojuB=x=>f1(x/uf('soju'));
+const rng=(a,b)=>{const A=pd(a),B=pd(b);return `${A.getMonth()+1}/${A.getDate()}~${B.getMonth()+1}/${B.getDate()}`};
+function baseCard(b,title){return `<div class="box"><div class="q">${title}</div><p class="note" style="margin:2px 0 10px">${rng(b.from,b.to)} · ${b.n}주 평균${b.n<4?` <span class="few">기록 ${b.n}주 — 4주가 쌓이면 더 정확해집니다</span>`:''}</p>
+ <div class="stats"><div><span class="k">주간 평균</span><b>${f1(b.wk)}잔</b><span class="note">소주 약 ${sojuB(b.wk)}병</span></div><div><span class="k">주간 음주일</span><b>${f1(b.days)}일</b></div><div><span class="k">1회 최대</span><b>${f1(b.max)}잔</b><span class="note">회당 평균 ${f1(b.per)}잔</span></div><div><span class="k">주간 술값 (추정)</span><b>${wonF(b.cost)}</b></div><div><span class="k">평균 회복 점수</span><b>${b.rec==null?'–':Math.round(b.rec)}</b><span class="note">${b.recN}건</span></div></div></div>`}
+function renderGoal(){const el=$('goalv');const pi=planInfo();const now=wk(new Date());
+ if(!pi){const b=baseline(now);
+  if(!b){el.innerHTML=`<div class="empty">기준점을 계산하려면 지난주까지의 기록이 필요합니다.<br>이번 주 기록을 남기고, 주가 끝나면 이 화면에 기준점이 나타납니다.</div>`;return}
+  const k=1-PCT/100;const pv=[1,2,3].map(i=>({i,wk:b.wk*k**i,days:b.days*k**i,max:b.max*k**i}));
+  el.innerHTML=baseCard(b,'나의 기준점 (최근 4주)')+`<div class="box"><div class="q">단계적 감량 플랜</div><p class="note" style="margin:4px 0 8px">4주를 한 단계로, 직전 단계 실제 평균에서 일정 비율씩 줄인 값을 다음 목표로 잡습니다.</p>
+  <div class="seg" role="group" aria-label="단계별 감량 폭">${[5,10,15,20].map(p=>`<button data-act="pct" data-v="${p}" class="${PCT===p?'on':''}" aria-pressed="${PCT===p}">-${p}%</button>`).join('')}</div>
+  <table class="tbl plan"><thead><tr><th>단계 (4주)</th><th class="num">주간 잔</th><th class="num">음주일</th><th class="num">1회 최대</th></tr></thead><tbody>
+  <tr><td>지금 (기준점)</td><td class="num" data-l="주간 잔">${f1(b.wk)}</td><td class="num" data-l="음주일">${f1(b.days)}</td><td class="num" data-l="1회 최대">${f1(b.max)}</td></tr>
+  ${pv.map(x=>`<tr><td>${x.i}단계 ${x.i===1?'(이번 주부터)':''}</td><td class="num" data-l="주간 잔">${f1(x.wk)}</td><td class="num" data-l="음주일">${f1(x.days)}</td><td class="num" data-l="1회 최대">${f1(x.max)}</td></tr>`).join('')}</tbody></table>
+  <p class="note">2단계부터는 목표를 지켰을 때의 예시입니다. 실제로는 직전 4주 평균을 기준으로 다시 계산하고, 목표를 못 지키면 같은 목표로 한 번 더 도전합니다.</p>
+  <button class="pri" data-act="planstart" style="width:100%;margin-top:6px">-${PCT}% 플랜 시작하기</button></div>`;return}
+ const P=pi.P,b=P.base,c=pi.cur,R=rewards(pi);const cw=c.weeks.find(w=>w.cur)||{wk:0,days:0,max:0};const wi=c.weeks.length;
+ const chip=(ok)=>ok==null?'':ok?'<span class="chip">달성</span>':'<span class="chip ng">초과</span>';
+ const tcell=(lab,unit,t,v,ok,sub)=>`<div><span class="k">${lab}</span><b>${f1(t)}${unit}</b><span class="note">이번 주 ${f1(v)}${unit} ${chip(v<=t+1e-9)}</span>${sub||''}</div>`;
+ const remain=Math.max(0,c.t.wk-cw.wk);
+ let h=`<div class="box goalhero"><div class="gh-top"><span class="k">감량 ${c.i+1}단계 · ${wi}/${STEP}주차 · 단계별 -${P.pct}%</span><span class="note">${rng(ds(c.s0),ds(c.e0))}</span></div>
+ <div class="gh-main"><div><span class="k">이번 주 남은 여유</span><div class="big">${f1(remain)}<small>잔</small></div><span class="note">소주 약 ${sojuB(remain)}병 · 이번 주 ${f1(cw.wk)} / ${f1(c.t.wk)}잔</span></div></div>
+ <div class="meter"><i class="${cw.wk>c.t.wk?'over':''}" style="width:${Math.min(100,c.t.wk?cw.wk/c.t.wk*100:0)}%"></i></div>
+ <div class="stats" style="margin-top:12px">${tcell('주간 목표','잔',c.t.wk,cw.wk)}${tcell('음주일 목표','일',c.t.days,cw.days)}${tcell('1회 최대 목표','잔',c.t.max,cw.max)}</div>
+ <p class="note" style="margin-top:10px">${c.act?`이번 단계 지난 ${c.weeks.filter(w=>!w.cur).length}주 평균: 주 ${f1(c.act.wk)}잔 · ${f1(c.act.days)}일 · 1회 최대 ${f1(c.act.max)}잔 — ${c.ok.wk?'<b class="okc">목표 안</b>':'<b class="warn">목표 초과</b>'}`:'이번 단계 첫 주입니다. 주가 끝나면 단계 평균이 계산됩니다.'}</p></div>`;
+ /* 보상 */
+ const nC=R.comp.length;const dRec=(R.recPlan&&b.rec!=null)?R.recPlan.v-b.rec:null;
+ h+=`<h2>줄인 만큼 얻은 것</h2><div class="stats rew"><div><span class="k">기준점 대비 ${R.saved<0?'더 마신 양':'줄인 양'}</span><b class="${R.saved<0?'warn':'okc'}">${f1(Math.abs(R.saved))}잔 ${nC?(R.saved<0?'더':'덜'):''}</b><span class="note">${nC?`${nC}주 누적 · 소주 약 ${sojuB(Math.abs(R.saved))}병`:'첫 주가 끝나면 계산됩니다'}</span></div>
+ <div><span class="k">${R.money<0?'더 쓴 돈 (추정)':'아낀 돈 (추정)'}</span><b class="${R.money<0?'warn':'okc'}">${wonF(Math.abs(R.money))}</b><span class="note">기준 주간 ${wonF(b.cost)} 대비</span></div>
+ <div><span class="k">회복 점수 변화</span><b class="${dRec==null?'':dRec>=0?'okc':'warn'}">${dRec==null?'–':(dRec>=0?'+':'')+Math.round(dRec)+'점'}</b><span class="note">${dRec==null?'기준 기간·플랜 기간 회복 기록이 필요합니다':`기준 ${Math.round(b.rec)}점 → 플랜 ${Math.round(R.recPlan.v)}점 (${R.recPlan.n}건)`}</span></div></div>
+ ${R.recBelow&&R.recAbove&&R.recBelow.n>=3&&R.recAbove.n>=3?`<p class="note">기준점보다 덜 마신 주의 평균 회복은 <b class="okc">${Math.round(R.recBelow.v)}점</b>, 기준점 이상 마신 주는 ${Math.round(R.recAbove.v)}점이었습니다.</p>`:`<p class="note">기준점보다 덜 마신 주와 많이 마신 주의 회복 비교는 각각 회복 기록이 3건 이상 쌓이면 보여드립니다.</p>`}
+ <p class="note">술값은 설정 탭의 주종별 가격(또는 기록 때 입력한 쓴 돈)으로 계산합니다. 진행 중인 이번 주는 주가 끝난 뒤 반영됩니다.</p>`;
+ /* 주간 차트 */
+ const bw=(b.weeks||[]).map(w=>({m:typeof w.m==='string'?pd(w.m):w.m,wk:w.wk,base:1}));
+ const pw=pi.steps.flatMap(s=>s.weeks.map(w=>({m:w.m,wk:w.wk,t:s.t.wk,cur:w.cur})));const all=[...bw,...pw].slice(-16);const n=all.length;
+ const mx=Math.max(b.wk*1.2,...all.map(w=>Math.max(w.wk,w.t||0)),1);
+ h+=`<h2>주간 음주량 추이</h2><div class="bars">${all.map(w=>`<div class="b${w.base?' bb':''}${!w.base&&w.wk>w.t?' over':''}${w.cur?' cw':''}" style="height:${w.wk/mx*100}%">${n<=12&&w.wk?`<span>${f1(w.wk)}</span>`:''}</div>`).join('')}${all.map((w,i)=>w.base?'':`<em class="ma tgt" style="left:calc(${i} * 100% / ${n});width:calc(100% / ${n});bottom:${w.t/mx*100}%"></em>`).join('')}<div class="goal basel" style="bottom:${b.wk/mx*100}%"><span>기준점 ${f1(b.wk)}잔</span></div></div>
+ <div class="blab">${all.map((w,i)=>`<span>${i%Math.ceil(n/6)===0?(w.m.getMonth()+1)+'/'+w.m.getDate():''}</span>`).join('')}</div>
+ <div class="legend"><i style="background:var(--mut);opacity:.5"></i>기준 기간 <i style="background:var(--em)"></i>플랜 기간 <i style="height:3px;background:var(--ink)"></i>단계 목표 <i style="height:0;border-top:2px dashed var(--amb);width:14px"></i>기준점</div>`;
+ /* 단계 기록 */
+ h+=`<h2>단계별 결과</h2><table class="tbl plan"><thead><tr><th>단계</th><th class="num">목표 (주/일/1회)</th><th class="num">실제</th><th class="num">결과</th></tr></thead><tbody>${pi.steps.slice().reverse().map(s=>`<tr><td><b>${s.i+1}단계</b> <span class="note">${rng(ds(s.s0),ds(s.e0))}</span></td><td class="num" data-l="목표">${f1(s.t.wk)} / ${f1(s.t.days)} / ${f1(s.t.max)}</td><td class="num" data-l="실제">${s.act?`${f1(s.act.wk)} / ${f1(s.act.days)} / ${f1(s.act.max)}`:'–'}</td><td class="num" data-l="결과">${!s.done?'<span class="chip no">진행 중</span>':s.ok.wk?'<span class="chip">달성</span>':'<span class="chip ng">미달성 → 재도전</span>'}</td></tr>`).join('')}</tbody></table>
+ <p class="note">결과는 주간 잔 수 기준으로 판정합니다. 다음 단계 목표 = 이번 단계 실제 평균 × ${(1-P.pct/100).toFixed(2)} (지금 목표보다 높아지지는 않음).</p>`;
+ h+=baseCard(b,'플랜 시작 때의 기준점');
+ h+=`<div class="row" style="margin-top:8px"><button data-act="planreset">플랜 다시 시작 (기준점 재계산)</button><button class="ghost" data-act="planend">플랜 끝내기</button></div><p class="note" id="planmsg" role="status"></p>`;
+ el.innerHTML=h}
+async function savePlan(){saveLocal();if(!S.demo&&col){try{await col.doc('settings').set({...S.settings})}catch(e){setSync('err')}}}
 /* goal units */
 const UNITS=[['soju','소주 병','병'],['sojug','소주 잔','잔'],['beer','맥주 500cc','잔'],['std','표준잔','잔']];
 const uf=k=>k==='std'?1:PM[k].ml*PM[k].abv/100*0.789/10;let CU='soju';
@@ -504,21 +605,22 @@ const stdOf=id=>{const el=$(id);if(el.dataset.std)return +el.dataset.std;const v
 function updConv(){for(const id of ['gx','gs']){const st=stdOf('s-'+id);$('cv-'+id).textContent=st?convTxt(st):''}
  const CL=condLine();$('clsug').innerHTML=CL.ok?`<div class="clsug"><span>내 컨디션 한계선은 약 <b>${f1(CL.c)}잔</b>(소주 약 ${f1(CL.c/uf('soju'))}병)입니다.</span><button data-act="usecl">이 값으로 설정</button></div>`:`<p class="note" style="margin:6px 0 0">회복 기록이 10건 쌓이면 내 기록으로 계산한 컨디션 한계선을 추천해 드립니다${CL.n?` (지금 ${CL.n}건)`:''}.</p>`}
 /* settings */
-function fillSettings(){renderTheme();const s=S.settings;CU=s.unit||'soju';$('s-w').value=s.w;$('s-age').value=s.age;$('s-ht').value=s.ht;$('s-sl').value=s.sl;$('s-fl').value=s.fl||'';$('s-tbw').textContent=`추정 체내 수분량 ${f1(TBW())}L (Watson 공식)`+(!s.age||!s.ht?' · 나이와 키를 넣으면 더 정확해집니다 (지금은 40세·172cm로 계산 중)':'');$('s-sex').value=s.sex;$('s-hr').value=s.hr;$('s-gs').value=r1(s.gs/uf(CU));$('s-gs').dataset.std=s.gs;$('s-gd').value=s.gd;$('s-gx').value=r1(s.gx/uf(CU));$('s-gx').dataset.std=s.gx;renderUnits()}
+function fillSettings(){renderTheme();$('plannote').hidden=!G().plan;$('pricegrid').innerHTML=P.map(p=>`<label>${p.n} ${p.u.split(' ')[0]}<input type="number" inputmode="numeric" data-price="${p.k}" value="${price(p.k)}"></label>`).join('');const s=S.settings;CU=s.unit||'soju';$('s-w').value=s.w;$('s-age').value=s.age;$('s-ht').value=s.ht;$('s-sl').value=s.sl;$('s-fl').value=s.fl||'';$('s-tbw').textContent=`추정 체내 수분량 ${f1(TBW())}L (Watson 공식)`+(!s.age||!s.ht?' · 나이와 키를 넣으면 더 정확해집니다 (지금은 40세·172cm로 계산 중)':'');$('s-sex').value=s.sex;$('s-hr').value=s.hr;$('s-gs').value=r1(s.gs/uf(CU));$('s-gs').dataset.std=s.gs;$('s-gd').value=s.gd;$('s-gx').value=r1(s.gx/uf(CU));$('s-gx').dataset.std=s.gx;renderUnits()}
 
 /* routing & render */
-const views=['log','recover','pattern','settings'];
+const views=['log','goal','recover','pattern','settings'];
 function view(){const h=location.hash.slice(1);return views.includes(h)?h:'log'}
 function render(){const v=view();views.forEach(x=>{$('v-'+x).hidden=x!==v});document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
  $('demobar').hidden=!S.demo;renderLabel();
- if(v==='log'){renderDrinks();renderDsum();renderList()}else if(v==='recover')renderRecover();else if(v==='pattern')renderPattern();else fillSettings()}
+ if(v==='log'){renderDrinks();renderDsum();renderList()}else if(v==='goal')renderGoal();else if(v==='recover')renderRecover();else if(v==='pattern')renderPattern();else fillSettings()}
 addEventListener('hashchange',()=>{render();scrollTo(0,0)});
 
 /* demo */
 function makeDemo(){const out=[];const R0=Math.random;const pick=a=>a[Math.floor(R0()*a.length)];
  const PL=[['work','team',30],['work','client',12],['work','exec',6],['work','cross',7],['work','event',3],['social','friend',16],['social','acq',5],['social','family',8],['social','partner',5],['solo','home',10],['solo','out',2],['occ','occ',4]];const tw=PL.reduce((a,x)=>a+x[2],0);
  const d=new Date();d.setDate(d.getDate()-80);let i=0;
- while(d<=new Date()){const dw=(d.getDay()+6)%7;if(R0()<[.12,.1,.18,.28,.5,.35,.08][dw]){let r=R0()*tw,pl=PL[0];for(const x of PL){if((r-=x[2])<=0){pl=x;break}}const [g,dd]=pl;
+ const taper=ds(addD(wk(new Date()),-35));
+ while(d<=new Date()){const dw=(d.getDay()+6)%7;const tp=ds(d)>=taper?.62:1;if(R0()<[.12,.1,.18,.28,.5,.35,.08][dw]*tp){let r=R0()*tw,pl=PL[0];for(const x of PL){if((r-=x[2])<=0){pl=x;break}}const [g,dd]=pl;
   const so=g==='work'?pick([1,1.5,2,2,2.5,3]):g==='solo'?pick([0,.5,1]):pick([0,.5,1,1,1.5]);const be=g==='solo'?pick([1,2,2]):R0()<.5?pick([0,1,2]):0;
   const drinks=[...(so?[{k:'soju',n:so}]:[]),...(be?[{k:g==='solo'?'can5':'beer',n:be}]:[])];if(!drinks.length)drinks.push({k:'wine',n:2});
   const will=g==='work'?(R0()<.45?'no':R0()<.75?'half':'want'):g==='solo'?pick(['want','want','half']):pick(['want','want','half']);
@@ -528,15 +630,16 @@ function makeDemo(){const out=[];const R0=Math.random;const pick=a=>a[Math.floor
 
 /* events */
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
- if(a==='inc'||a==='dec'){const k=b.dataset.k;D.c[k]=Math.max(0,(D.c[k]||0)+(a==='inc'?(k==='soju'||k==='makgeolli'?.5:1):-(k==='soju'||k==='makgeolli'?.5:1)));renderDrinks();renderDsum()}
- else if(a==='save'){const s=draftSession();if(!s.drinks.length){$('savemsg').textContent='마신 술을 하나 이상 담아 주세요.';return}
-  if(!D.pg||!D.pd){$('savemsg').textContent='자리를 골라 주세요 (대분류와 세부).';return}
-  const old=s.id&&S.sessions.find(x=>x.id===s.id);s.id=s.id||'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);s.rec=old?old.rec||null:null;s.u=Date.now();
-  S.sessions=S.sessions.filter(x=>x.id!==s.id).concat(s);newDraft();render();$('savemsg').innerHTML='저장했습니다. 다음 날 <a href="#recover">회복 탭</a>에서 몸 상태를 남겨 주세요.';await persist(s)}
- else if(a==='pg'){const p=PLACE.find(x=>x.k===b.dataset.v);D.pg=p.k;D.pd=p.d.length===1?p.d[0][0]:(p.d.some(x=>x[0]===D.pd)?D.pd:'');renderCtx()}
- else if(a==='pd'){D.pd=b.dataset.v;renderCtx()}
- else if(a==='why'){const v=b.dataset.v;D.why=D.why.includes(v)?D.why.filter(x=>x!==v):[...D.why,v];renderCtx()}
- else if(a==='will'){D.will=D.will===b.dataset.v?'':b.dataset.v;renderCtx()}
+ if(a==='inc'||a==='dec'){const k=b.dataset.k;D.c[k]=Math.max(0,(D.c[k]||0)+(a==='inc'?(k==='soju'||k==='makgeolli'?.5:1):-(k==='soju'||k==='makgeolli'?.5:1)));
+  if(a==='inc'){const now=new Date();if(!D.tt){if(!D.id&&D.date===today()){D.live=true;const s0=rnd5(now,false);D.start=hm(s0);D.end=hm(new Date(Math.max(rnd5(now,true).getTime(),s0.getTime()+5*6e4)))}else if(D.live){D.end=hm(new Date(Math.max(rnd5(now,true).getTime(),times({date:D.date,start:D.start,end:D.start})[0].getTime()+5*6e4)))}$('f-start').value=D.start;$('f-end').value=D.end}if(D.live)D.lt=Date.now()}
+  renderDrinks();renderDsum();autosave()}
+ else if(a==='finish'){if(!D.id){$('savemsg').textContent='마신 술을 담으면 자동으로 저장됩니다.';return}
+  if(D.live){if(!D.tt&&Date.now()-(D.lt||0)<3*36e5){D.end=hm(rnd5(new Date(),true));$('f-end').value=D.end}D.live=false;autosave()}
+  const noPlace=!(D.pg&&D.pd);newDraft();render();$('savemsg').innerHTML=(noPlace?'<span class="warn">자리를 고르지 않아 패턴 분석에서 \'분류 안 됨\'으로 집계됩니다. 목록의 수정에서 고를 수 있습니다.</span> ':'')+'기록을 마쳤습니다. 다음 날 <a href="#recover">회복 탭</a>에서 몸 상태를 남겨 주세요.'}
+ else if(a==='pg'){const p=PLACE.find(x=>x.k===b.dataset.v);D.pg=p.k;D.pd=p.d.length===1?p.d[0][0]:(p.d.some(x=>x[0]===D.pd)?D.pd:'');renderCtx();autosave()}
+ else if(a==='pd'){D.pd=b.dataset.v;renderCtx();autosave()}
+ else if(a==='why'){const v=b.dataset.v;D.why=D.why.includes(v)?D.why.filter(x=>x!==v):[...D.why,v];renderCtx();autosave()}
+ else if(a==='will'){D.will=D.will===b.dataset.v?'':b.dataset.v;renderCtx();autosave()}
  else if(a==='pgx'){const k=b.dataset.k;OPEN.has(k)?OPEN.delete(k):OPEN.add(k);renderPattern()}
  else if(a==='calp'||a==='caln'){CALM=new Date(CALM.getFullYear(),CALM.getMonth()+(a==='calp'?-1:1),1);renderPattern()}
  else if(a==='unit'){const nu=b.dataset.v;for(const id of ['s-gs','s-gx']){const st=stdOf(id);if(st){$(id).dataset.std=st;$(id).value=r1(st/uf(nu))}}CU=nu;renderUnits()}
@@ -544,22 +647,26 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
  else if(a==='backup'){const data=S.demo?real||[]:S.sessions;const blob=new Blob([JSON.stringify({app:'sulgirok',v:1,exportedAt:new Date().toISOString(),settings:S.settings,sessions:data},null,1)],{type:'application/json'});const u=URL.createObjectURL(blob);const el=document.createElement('a');el.href=u;el.download=`절주기록-백업-${today()}.json`;document.body.appendChild(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);$('dmsg').textContent=`${data.length}건을 백업 파일로 저장했습니다.`}
  else if(a==='install'){if(window.__bip){window.__bip.prompt();try{await window.__bip.userChoice}catch(e){}window.__bip=null;$('installbtn').hidden=true}}
  else if(a==='introok'){try{localStorage.setItem('sulgirok.intro','1')}catch(e){}$('intro').hidden=true}
+ else if(a==='pct'){PCT=+b.dataset.v;renderGoal()}
+ else if(a==='planstart'){const now=wk(new Date());const bs=baseline(now);if(!bs)return;S.settings.plan={start:ds(now),pct:PCT,base:{...bs,weeks:bs.weeks.map(w=>({m:ds(w.m),wk:w.wk}))},created:Date.now()};render();await savePlan()}
+ else if(a==='planreset'||a==='planend'){if(b.dataset.c!=='1'){b.dataset.c='1';const t=b.textContent;b.textContent=a==='planend'?'정말 끝낼까요? 한 번 더 누르세요':'기준점을 다시 계산합니다. 한 번 더 누르세요';setTimeout(()=>{b.dataset.c='';b.textContent=t},3500);return}
+  S.settings.plan=null;if(a==='planreset')PCT=10;render();await savePlan()}
  else if(a==='theme'){applyTheme(b.dataset.v);renderTheme()}
  else if(a==='per'){PER=b.dataset.v;renderPattern()}
- else if(a==='reset'){newDraft();render()}
- else if(a==='edit'){const s=S.sessions.find(x=>x.id===b.dataset.id);if(!s)return;const c={};let cu=null;(s.drinks||[]).forEach(d=>{if(d.k==='custom')cu=d;else c[d.k]=d.n});D={id:s.id,date:s.date,start:s.start,end:s.end,c,cml:cu?cu.ml:'',cabv:cu?cu.abv:'',cn:cu?cu.n:'',note:s.note||'',food:s.food===false?'0':'1',pg:s.place?s.place.g:'',pd:s.place?s.place.d:'',why:[...(s.why||[])],will:s.will||''};fillDraft();renderDrinks();renderDsum();scrollTo({top:0,behavior:'smooth'})}
+ else if(a==='reset'){if(D.live){D.live=false;autosave()}newDraft();render()}
+ else if(a==='edit'){const s=S.sessions.find(x=>x.id===b.dataset.id);if(!s)return;if(D.live&&D.id!==s.id){D.live=false;autosave()}loadSessionToDraft(s,s.live?{live:true,tt:false,lt:s.u||Date.now()}:{});renderDrinks();renderDsum();scrollTo({top:0,behavior:'smooth'})}
  else if(a==='del'){if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='정말 삭제?';b.classList.add('warn');setTimeout(()=>{b.dataset.c='';b.textContent='삭제';b.classList.remove('warn')},3000);return}
   const id=b.dataset.id;S.sessions=S.sessions.filter(x=>x.id!==id);if(D.id===id)newDraft();render();await unpersist(id)}
  else if(a==='rset'){R[b.dataset.k]=+b.dataset.v;drawR()}
  else if(a==='rsave'){const s=S.sessions.find(x=>x.id===$('r-sess').value);if(!s){$('rmsg').textContent='먼저 음주 기록을 남겨 주세요.';return}const hr=$('r-hr').value;s.rec={...R,hr:hr?+hr:'',bed:$('r-bed').value,wake:$('r-wake').value,at:Date.now()};s.u=Date.now();$('rmsg').textContent=`저장했습니다 · 회복 ${recScore(s.rec)}점`;renderLabel();renderRecover();await persist(s)}
- else if(a==='ssave'){const n=(id,d)=>{const v=parseFloat($(id).value);return isFinite(v)&&v>0?v:d};Object.assign(S.settings,{w:n('s-w',70),sex:$('s-sex').value,age:n('s-age',''),ht:n('s-ht',''),sl:n('s-sl',7),fl:$('s-fl').value,hr:n('s-hr',''),gs:r1(stdOf('s-gs')||10),gd:n('s-gd',2),gx:r1(stdOf('s-gx')||6),unit:CU});saveLocal();$('smsg').textContent='저장했습니다.';simC.clear();fillSettings();renderLabel();if(!S.demo&&col){try{await col.doc('settings').set({...S.settings})}catch(e){setSync('err')}}}
+ else if(a==='ssave'){const n=(id,d)=>{const v=parseFloat($(id).value);return isFinite(v)&&v>0?v:d};Object.assign(S.settings,{w:n('s-w',70),sex:$('s-sex').value,age:n('s-age',''),ht:n('s-ht',''),sl:n('s-sl',7),fl:$('s-fl').value,price:Object.fromEntries([...document.querySelectorAll('[data-price]')].map(i=>[i.dataset.price,+i.value>=0&&i.value!==''?+i.value:PRICE0[i.dataset.price]])),plan:S.demo?S._planBak:S.settings.plan,hr:n('s-hr',''),gs:r1(stdOf('s-gs')||10),gd:n('s-gd',2),gx:r1(stdOf('s-gx')||6),unit:CU});saveLocal();$('smsg').textContent='저장했습니다.';simC.clear();fillSettings();renderLabel();if(!S.demo&&col){try{await col.doc('settings').set({...S.settings})}catch(e){setSync('err')}}}
  else if(a==='export'){const txt=JSON.stringify({settings:S.settings,sessions:S.demo?real||[]:S.sessions},null,1);try{await navigator.clipboard.writeText(txt);$('dmsg').textContent=`${(S.demo?real||[]:S.sessions).length}건을 복사했습니다. 메모장 등에 붙여 백업하세요.`}catch(err){$('imp').value=txt;$('dmsg').textContent='복사가 막혀 아래 칸에 넣었습니다. 직접 선택해 복사하세요.'}}
  else if(a==='import'){await importText($('imp').value)}
- else if(a==='demo-on'){if(!S.demo){real=S.sessions;S.demo=true;S.sessions=makeDemo()}location.hash='pattern';render()}
- else if(a==='demo-off'){S.demo=false;S.sessions=real||[];real=null;render()}
+ else if(a==='demo-on'){if(!S.demo){real=S.sessions;S._planBak=S.settings.plan;S.demo=true;S.sessions=makeDemo();const st=addD(wk(new Date()),-35);const bs=baseline(st);S.settings.plan=bs?{start:ds(st),pct:10,base:{...bs,weeks:bs.weeks.map(w=>({m:ds(w.m),wk:w.wk}))}}:null}location.hash='goal';render()}
+ else if(a==='demo-off'){S.demo=false;S.sessions=real||[];real=null;S.settings.plan=S._planBak||null;render()}
 });
-const bind=(id,k)=>$(id).addEventListener('input',e=>{D[k]=e.target.value;renderDsum()});
-bind('f-date','date');bind('f-start','start');bind('f-end','end');bind('c-ml','cml');bind('c-abv','cabv');bind('c-n','cn');bind('f-note','note');bind('f-food','food');$('f-food').addEventListener('change',e=>{D.food=e.target.value;renderDsum()});
+const bind=(id,k)=>$(id).addEventListener('input',e=>{D[k]=e.target.value;if(id==='f-start'||id==='f-end')D.tt=true;if(id==='f-date'&&D.live&&D.date!==today()){D.live=false}renderDsum();autosave()});
+bind('f-date','date');bind('f-start','start');bind('f-end','end');bind('c-ml','cml');bind('c-abv','cabv');bind('c-n','cn');bind('f-note','note');bind('f-cost','cost');bind('f-food','food');$('f-food').addEventListener('change',e=>{D.food=e.target.value;renderDsum();autosave()});
 document.addEventListener('input',e=>{if(e.target.id==='s-gs'||e.target.id==='s-gx'){delete e.target.dataset.std;updConv();return}if(e.target.id==='r-bed'||e.target.id==='r-wake'){R.bed=$('r-bed').value;R.wake=$('r-wake').value;sleepNote();return}if(e.target.id==='r-hr'){R.hr=e.target.value?+e.target.value:'';const base=+S.settings.hr;$('r-hrn').textContent=base&&R.hr?`평소(${base}) 대비 ${R.hr-base>=0?'+':''}${R.hr-base}bpm`:''}});
 $('r-sess').addEventListener('change',loadR);
 setInterval(renderLabel,60000);
@@ -567,7 +674,7 @@ try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{i
 new MutationObserver(()=>{if(getTheme()==='auto')render()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 $('tc').setAttribute('content',CV('--bg'));
 
-loadLocal();newDraft();setSync('local');render();initDb();
+loadLocal();newDraft(true);restoreDraft();setSync('local');render();initDb();
 try{if(!localStorage.getItem('sulgirok.intro'))$('intro').hidden=false}catch(e){}
 if(FEEDBACK_URL&&/^https:\/\//.test(FEEDBACK_URL)){$('fbbox').hidden=false;$('fblink').href=FEEDBACK_URL}
 if(STANDALONE){document.querySelectorAll('.sa-only').forEach(e=>e.hidden=false);
